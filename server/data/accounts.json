@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1747742981985",
+    "name": "shiv",
+    "mobileNumber": "U2FsdGVkX1+jrWWDzEaFbeHtVE/Y42YW2xaojU0vhl8=",
+    "password": "U2FsdGVkX1/FfSrT/yeQXqIrAbsBz5syoMSRRNutUL8=",
+    "lastClaim": null,
+    "nextClaimTime": "2025-05-20T13:09:45.522Z",
+    "createdAt": "2025-05-20T12:09:42.002Z",
+    "countdown": {
+      "hours": 0,
+      "minutes": 19,
+      "seconds": 7,
+      "canClaimNow": true
+    },
+    "updatedAt": "2025-05-20T12:50:38.522Z"
+  },
+  {
+    "id": "1747743536073",
+    "name": "likhith1",
+    "mobileNumber": "U2FsdGVkX1+B7hNIv9IREoW5ThyZ82zrAhkiBb+URcY=",
+    "password": "U2FsdGVkX191B+A0uu32z040jDDl4bIhndu2bVcvUzM=",
+    "lastClaim": null,
+    "nextClaimTime": "2025-05-20T12:53:24.936Z",
+    "createdAt": "2025-05-20T12:18:56.082Z",
+    "countdown": {
+      "hours": 0,
+      "minutes": 2,
+      "seconds": 47,
+      "canClaimNow": true
+    },
+    "updatedAt": "2025-05-20T12:50:37.936Z"
+  },
+  {
+    "id": "1747744561253",
+    "name": "pradeep",
+    "mobileNumber": "U2FsdGVkX183Ch4Jn9ceBnbvlPNJbMebtM86S+dbotE=",
+    "password": "U2FsdGVkX18hjIlV59Se8HAYZLGkm0qqJf2oyiX/gBg=",
+    "lastClaim": null,
+    "nextClaimTime": "2025-05-20T13:10:01.816Z",
+    "createdAt": "2025-05-20T12:36:01.297Z",
+    "countdown": {
+      "hours": 0,
+      "minutes": 19,
+      "seconds": 8,
+      "canClaimNow": true
+    },
+    "updatedAt": "2025-05-20T12:50:53.816Z"
+  },
+  {
+    "id": "1747744635676",
+    "name": "sister",
+    "mobileNumber": "U2FsdGVkX1/J3X9QDjeEVbLOG20M8xLpfoRpXFgV/nE=",
+    "password": "U2FsdGVkX19dmE6PLvrOT5q6urbCc8SZ/BSr3atGxl0=",
+    "lastClaim": null,
+    "nextClaimTime": "2025-05-20T13:11:41.563Z",
+    "createdAt": "2025-05-20T12:37:15.720Z",
+    "countdown": {
+      "hours": 0,
+      "minutes": 20,
+      "seconds": 48,
+      "canClaimNow": true
+    },
+    "updatedAt": "2025-05-20T12:50:53.563Z"
+  }
+]
